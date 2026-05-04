@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(python3 _bmad/scripts/resolve_config.py --project-root \"D:/optum/jira2rally\" --key agents)",
+      "Bash(python _bmad/scripts/resolve_config.py --project-root \"D:/optum/jira2rally\" --key agents)",
+      "Bash(set PYTHONIOENCODING=utf-8)",
+      "Bash(python -c \"import sys; sys.stdout.reconfigure\\(encoding=''''utf-8''''\\); exec\\(open\\(''''_bmad/scripts/resolve_config.py''''\\).read\\(\\)\\)\" -- --project-root \"D:/optum/jira2rally\" --key agents)",
+      "Bash(python _bmad/scripts/resolve_customization.py --skill \".claude/skills/bmad-create-prd\" --key workflow.on_complete)",
+      "Bash(python _bmad/scripts/resolve_customization.py --skill \".claude/skills/bmad-create-ux-design\" --key workflow)",
+      "Bash(python3 _bmad/scripts/resolve_customization.py --skill .claude/skills/bmad-create-architecture --key workflow)",
+      "Bash(python _bmad/scripts/resolve_customization.py --skill .claude/skills/bmad-create-architecture --key workflow)",
+      "Bash(python _bmad/scripts/resolve_customization.py --skill .claude/skills/bmad-create-architecture --key workflow.on_complete)",
+      "Bash(python _bmad/scripts/resolve_customization.py --skill .claude/skills/bmad-create-epics-and-stories --key workflow)",
+      "Bash(python _bmad/scripts/resolve_customization.py --skill .claude/skills/bmad-create-story --key workflow)",
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(mkdir -p hooks context pages components)",
+      "Bash(touch hooks/.gitkeep context/.gitkeep pages/.gitkeep components/.gitkeep)",
+      "Bash(pip install:*)",
+      "Bash(cp .env.example .env)",
+      "Bash(python -c \"from cryptography.fernet import Fernet; print\\(Fernet.generate_key\\(\\).decode\\(\\)\\)\")",
+      "Bash(docker-compose up:*)",
+      "Bash(docker compose:*)",
+      "Bash(python -c \"from app.main import app; print\\(''FastAPI app created:'', app.title, app.version\\)\")",
+      "Bash(npx tsc:*)",
+      "Bash(npm run:*)",
+      "Bash(python -m pytest tests/test_health.py -v)",
+      "Bash(python -c \"from app.main import app; print\\(''Routes:'', [r.path for r in app.routes]\\)\")",
+      "Bash(npm --version)",
+      "Bash(npm init:*)",
+      "Bash(gh auth:*)"
+    ]
+  }
+}

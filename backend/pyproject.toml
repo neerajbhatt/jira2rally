@@ -1,0 +1,31 @@
+[project]
+name = "jira2rally-backend"
+version = "0.1.0"
+description = "Jira to Rally migration tool - Backend API"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.136.1,<0.137",
+    "uvicorn[standard]",
+    "sqlmodel>=0.0.38,<0.1",
+    "alembic",
+    "psycopg2-binary",
+    "pyral",
+    "jira",
+    "cryptography",
+    "structlog",
+    "pydantic-settings",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "httpx",
+    "pytest-cov",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
